@@ -2,6 +2,10 @@
 
 This batch script helps automate the process of setting up and running a PaperMC Minecraft server. The script allows users to easily download the correct PaperMC version, set up the server, and configure it to their preferences, including the RAM allocation.
 
+## Preview
+
+![PaperMC-Localhost setup and server startup dry-run output](docs/screenshots/papermc-localhost-demo.png)
+
 ## Features
 
 - **Automated PaperMC Setup**: Downloads the specified Minecraft version and PaperMC build.
