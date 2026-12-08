@@ -1,5 +1,9 @@
 # Minecraft Server Setup Script
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE.md)
+[![Platform](https://img.shields.io/badge/Platform-Windows-0078D6?logo=windows&logoColor=white)](Setup.bat)
+[![PaperMC](https://img.shields.io/badge/Server-PaperMC-orange)](Install-PaperMC.bat)
+
 This batch script helps automate the process of setting up and running a PaperMC Minecraft server. The script allows users to easily download the correct PaperMC version, set up the server, and configure it to their preferences, including the RAM allocation.
 
 ## Preview
